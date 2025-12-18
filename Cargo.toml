@@ -1,0 +1,13 @@
+[package]
+name = "madt"
+version = "0.1.0"
+edition = "2024"
+
+
+
+[dependencies]
+eframe = { version = "0.28.0", features = ["default_fonts"] }
+rfd = "0.14.0"
+zip = "0.6.6"
+image = "0.24.7"
+toml = "0.8.10"
